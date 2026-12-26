@@ -1,0 +1,16 @@
+# Local builds, packages and test fixtures
+/bin/
+/obj/
+/outputs/
+/tests/runs/
+/work/
+
+# IDE and user settings
+.vs/
+.idea/
+*.user
+*.suo
+
+# Windows Explorer
+Thumbs.db
+Desktop.ini
