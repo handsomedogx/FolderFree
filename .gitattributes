@@ -1,0 +1,4 @@
+# Keep the manifest and other build inputs identical on Windows and in source archives.
+* text=auto eol=lf
+*.ico binary
+*.png binary
